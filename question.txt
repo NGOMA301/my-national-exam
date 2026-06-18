@@ -1,0 +1,39 @@
+swiftwheels enterprise is a company that rents and sells company located in Huye city, southern province, Rwanda. currently its daily operations are run manually. core operations such as fleet management, rental reservations, vehicle sales, promotions, customer feedback handling, and employee coordination rely heavily on manual tools, including logbooks, paper forms, receipt books, notice boards, and verbal communication.
+
+As the business grows, the manual system has shown significant limitations. it is time consuming, prone to errors, and struggle to provide real-time updates on vehicle availability,
+booking, or sales. employee must manually track tasks and customer requests, which leads to operational delays, inefficiencies, and missed business opportunities.
+
+swiftwheels aims to digitalize operations through a real-time, scalable web based application that streamlines workflows, reduces errors, and elevates customer experience driving efficiency, satisfaction, and sustainable business growth
+
+
+
+Task: Vehicle Rental & Reservation Subsystem(VRS)
+
+as a full stack developer, you are tasked to develop the VRS web based application by using Node.js and react.js.
+
+
+Perform the following activity to accomplish the above task:
+ 1. Use Atributes provided below to design an entity relation diagram(ERD) that presents the relationship between their entities. 
+
+ Entinty and atributes are 
+    a. Customer(Full_Name, National_ID, Phone, Email, Address)
+    b. Vehicle(Plate_Number, Brand, Model, Year, Vehicle_Type, Purchase_price, Status)
+    c. Reservation_Rental(Reservation_date, Start_Date, End_Date, Resavation_Status, Rental_Date, Return_Date, Rental_Fee, Rental_Status)
+    d. Users(UserName, Password, Role)
+
+> A cutomer can make many reservations or rental
+> Each Reservation or rental belongs to one customer only
+> A vehicle can be reserved or rented many times
+> Each Resavation or rental involves one vehicle only
+> A user can record many reservations or rentals
+> Each reservation or rental is recorded by one user only
+
+2. indicate appropriate primary key with (PK) and foreign key with (FK) based on the relationship among the entities
+3. design Level 0 DFD(context diagram) showing the system and external entities.
+4. create database called VRS with customer, vehicle, reservation_rental, and users table as designed in ERD.
+5. prepare your backend and frontend environments
+6. Your web application should allow users to perform CRUD operations, search records and should be responsive.
+7. create a session based login user account.
+8. generate a customer vehicle reservation-rental report.
+	> The report should display this information:
+	customer full name, customer national id, customer phone number, vehicle plate number, vehicle bland, vehicle model, year, vehicle type, reservation date, rental start, rental end 	dates, reservation status, rental date, return date, rental fee and rental status
